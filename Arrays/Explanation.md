@@ -1,0 +1,51 @@
+# This Explains the array questions solved. This is just the basic idea of the questions for revision.
+
+## Question Index
+
+- #### 0001_Two_Sum.
+- #### 0041_First_Missing_Positive
+- #### 4144_Sum_of_Subarray_Extremum_Ratios_I
+
+## 0001_Two_Sum
+
+``` 
+Hashing Question
+
+In this question we have to find the target by finding the summation of any two numbers present in the array. If the target is found we return the index of the two numbers.
+
+First we create an unordered map (mpp) of <int , int> to store the remainder of the target after we subtract each index from the target.
+
+We initiate a for loop till the end of the array.
+
+A int variable as remainder is initialised to store target - nums[i].
+
+If remainder if found in the unorderd ma we return {i , mpp[remainder]}
+
+Else we add that nums[i] to the unordered map.
+
+The loop repeats this process till the end of the aray, if till then the target sum is not reached it returns {} after the end of the loop.
+```
+---
+
+## 0041_First_Missing_Positive
+
+```
+Hashing question
+
+In this question we have to find the first missing positive number in the array.
+
+First we create an unordered map (mpp) of <int , int> to store the elements of the array in it for later checking.
+
+Then we create a for loop from i = 1 till array.size() + 1. Then we check if i is present int the map. Whenever we get mpp.find() == mpp.end() we return that value of i;
+
+Note : We traverse till array.size() + 1 because if the array contains all numbers form 1 till array.size(), the first missing number is array.size() + 1.
+```
+---
+
+## 4144_Sum_of_Subarray_Extremum_Ratios_I
+
+```
+
+
+```
+---
