@@ -2,9 +2,9 @@
 
 ## Question Index
 
-- #### 0001_Two_Sum.
-- #### 0041_First_Missing_Positive
-- #### 4144_Sum_of_Subarray_Extremum_Ratios_I
+- #### [0001_Two_Sum](#0001_two_sum)
+- #### [0041_First_Missing_Positive](#0041_first_missing_positive)
+- #### [4144_Sum_of_Subarray_Extremum_Ratios_I](#4144_sum_of_subarray_extremum_ratios_i)
 
 ## 0001_Two_Sum
 
@@ -45,7 +45,7 @@ Note : We traverse till array.size() + 1 because if the array contains all numbe
 ## 4144_Sum_of_Subarray_Extremum_Ratios_I
 
 ```
-
+Brute force question
 
 ```
 ---
