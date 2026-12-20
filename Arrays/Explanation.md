@@ -47,5 +47,15 @@ Note : We traverse till array.size() + 1 because if the array contains all numbe
 ```
 Brute force question
 
+In this question we have to find the sum of the division of the max and min element in each subarray of the given array. We have to return the answer in double data type.
+
+First we declare a double data type variable to store the output value and for returning it as an answer.
+
+Then we create an i loop which traverses from 0 to end of array (outer loop). Then we create two variables mi (minimum value in subarray) and mx (maximum value in subarray).
+
+Then we initialize the j loop (inner loop) which runs from i to end if array. After one complete run of the j loop till end of array we have the sum of all the subarrays (mx/mi in this question) from i to end of array. 
+
+We then return the final answer in the double data type variable made in the beginning of the question.
+
 ```
 ---
