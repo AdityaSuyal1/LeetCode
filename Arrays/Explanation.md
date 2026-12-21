@@ -84,13 +84,13 @@ We then add the range variable to the output long long variable.
 ```
 Approach Used :- Hashing/Hash Table
 
-In this question we are provided with a n*n matrix in which we have to find repeating number and missing number. Condition : numbers are present to be from [1 , n^2^].
+In this question we are provided with a n*n matrix in which we have to find repeating number and missing number. Condition : numbers are present to be from [1 , n^2].
 
 First we create a vector of int type of size 2. Then we create an unordered map of <int , int> named mpp to store all the matrix elements. A int variable sum is also created to store the sum of the elements of the matrix.
 
 We then traverse each element of the matrix using two for loop i(outer loop) and j(inner loop). We then check if the current element is already present in the map. If yes we add that element to out otherwise we add that element to the map and add its value to a sum variable.
 
-After the traversal of the loop we subtract the sum value from the expected sum of the first n^2^ elements. We get the missing element in this way. 
+After the traversal of the loop we subtract the sum value from the expected sum of the first n^2 elements. We get the missing element in this way. 
 
 We then return the out vector as a result.
 
