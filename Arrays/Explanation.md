@@ -6,11 +6,12 @@
 - #### [0041_First_Missing_Positive](#0041_first_missing_positive-1)
 - #### [4144_Sum_of_Subarray_Extremum_Ratios_I](#4144_sum_of_subarray_extremum_ratios_i-1)
 - #### [2104_Sum_of_Subarray_Ranges](#2104_sum_of_subarray_ranges-1)
+- #### [2965_Find_Missing_and_Repeated_Values](#2965_find_missing_and_repeated_values-1)
 
 ## 0001_Two_Sum
 
 ``` 
-Hashing used
+Approach Used :- Hashing/Hash Table
 
 In this question we have to find the target by finding the summation of any two numbers present in the array. If the target is found we return the index of the two numbers.
 
@@ -31,7 +32,7 @@ The loop repeats this process till the end of the aray, if till then the target 
 ## 0041_First_Missing_Positive
 
 ```
-Hashing used
+Approach Used :- Hashing/Hash Table
 
 In this question we have to find the first missing positive number in the array.
 
@@ -46,7 +47,7 @@ Note : We traverse till array.size() + 1 because if the array contains all numbe
 ## 4144_Sum_of_Subarray_Extremum_Ratios_I
 
 ```
-Brute force approach used
+Approach Used :- Brute Force
 
 In this question we have to find the sum of the division of the max and min element in each subarray of the given array. We have to return the answer in double data type.
 
@@ -64,7 +65,7 @@ We then return the final answer in the double data type variable made in the beg
 ## 2104_Sum_of_Subarray_Ranges
 
 ```
-Brute force approach used
+Approach Used :- Brute Force
 
 In this question we have to find the sum of the difference between the max and min element in the subarrays of a given array.
 
@@ -74,6 +75,24 @@ Then we initialize for loop i (outer loop) from 0 to last index of array. We the
 
 Then we initialize the for loop j (inner loop) from i to the last index of the array. This way all the subarrays of the array are considered. We then find the min and max of the subarray at each iteration then subtract them and store it in an int variable named range. 
 We then add the range variable to the output long long variable.
+
+```
+---
+
+## 2965_Find_Missing_and_Repeated_Values
+
+```
+Approach Used :- Hashing/Hash Table
+
+In this question we are provided with a n*n matrix in which we have to find repeating number and missing number. Condition : numbers are present to be from [1 , n^2^].
+
+First we create a vector of int type of size 2. Then we create an unordered map of <int , int> named mpp to store all the matrix elements. A int variable sum is also created to store the sum of the elements of the matrix.
+
+We then traverse each element of the matrix using two for loop i(outer loop) and j(inner loop). We then check if the current element is already present in the map. If yes we add that element to out otherwise we add that element to the map and add its value to a sum variable.
+
+After the traversal of the loop we subtract the sum value from the expected sum of the first n^2^ elements. We get the missing element in this way. 
+
+We then return the out vector as a result.
 
 ```
 ---
