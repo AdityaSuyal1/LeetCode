@@ -11,6 +11,9 @@ public:
         while(i < temp.size()){
                 out += temp[i];
                 i++;
+                if(temp[i] == 0){
+                    break;
+                }
         }
         return out;
     }
