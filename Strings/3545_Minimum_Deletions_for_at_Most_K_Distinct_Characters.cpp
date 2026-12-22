@@ -7,16 +7,10 @@ public:
             temp[(int)s[i] - 'a']++;
         }
         sort(temp.rbegin() , temp.rend());
-        int i = 0;
+        int i = k;
         while(i < temp.size()){
-            while(k > 0){
-                k --;
-                i++;
-            }
-            while(i < temp.size()){
                 out += temp[i];
                 i++;
-            }
         }
         return out;
     }
