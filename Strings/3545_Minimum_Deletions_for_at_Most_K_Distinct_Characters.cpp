@@ -1,7 +1,7 @@
 class Solution {
 public:
     int minDeletion(string s, int k) {
-        vector<int> temp(26);
+        vector<int> temp (26);
         int out = 0;
         for(int i = 0 ; i < s.size() ; i++){
             temp[(int)s[i] - 'a']++;
