@@ -9,7 +9,7 @@
 ## 0319_Bulb_Switcher
 
 ```
-Approach Used : Math (Observation)
+Approach Used : Math (Observation), only perfect squares have even number of prime factors.
 
 
 
